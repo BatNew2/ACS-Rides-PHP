@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:display=swap');
+@font-face {
+    font-family: "akira-ex";
+    src: url(/static/AkiraExpandedDemo.ttf);
+    font-style: normal;
+    font-weight: normal;
+
+}
+.index-font {
+    font-family: "akira-ex";
+    font-size: calc(0.9vw + 0.9vh);;
+    color: #eeeba8;
+    font-weight: 500;
+    text-align:left;
+}
+@keyframes fade-inout{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+.special-font {
+    opacity: 0;
+    font-weight: 900;
+    animation: fade-inout 1.5s forwards;
+    animation-delay: 0.5s;
+}
+.normal-text {
+    opacity: 0;
+    animation: fade-inout 1.5s forwards;
+    animation-delay: 2s;
+}
+.first {
+    animation: fade-inout 1.5s forwards;
+    animation-delay: 0.5s;
+}
+.big {
+    font-size: calc(3vw + 3vh);;
+}
+.second{
+    animation: fade-inout 1.5s forwards;
+    animation-delay: 0.75s;
+}
+.green-special{
+    animation: fade-inout 1.5s forwards;
+    animation-delay: 1.5s;
+}
+.cream-bg {
+    background-color: #eeeba8;
+    border-radius: 1%;
+    text-align: center;
+}
+.div-centered {
+    margin-right: 5%;
+    margin-left: 5%;
+}
+.circle-green {
+    position: relative;
+    width: calc(5vw + 3vh);;
+    height: calc(5vw + 3vh);;
+    border-radius: 50%;
+    background-color: #597d35;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ml-20{
+    margin-left: 4%;
+}

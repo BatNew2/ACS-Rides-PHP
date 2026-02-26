@@ -1,0 +1,464 @@
+.navbar {
+    background-color: #132f85 !important;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+html {
+    height: 100%
+}
+.inline {
+    display: flex;
+}
+.readjust {
+    margin-left: 1%;
+    padding-top: 2.5%;
+}
+#anchor {
+    margin-left: auto;
+}
+html {
+  scroll-behavior: smooth;
+}
+.signup{
+    margin-left:20%;
+}
+body {
+    background-color: #132f85;
+    height: 100%;
+}
+invisible-red{
+    opacity: 0.0;
+}
+invisible-black{
+    color: #292b2c;
+}
+.bi-person-circle{
+    margin-top:-3.25%;
+}
+.form_ver{
+    width:100%;
+    height:100px;
+    text-align:center;
+    font-size:300%;
+    letter-spacing:10px;
+}
+.container-custom{
+    min-width:90%
+}
+.bi-car-front{
+    margin-top:-3.25%;
+}
+.radio{
+    margin-bottom: 0px
+}
+.custom-bi{
+    margin-bottom:1.75%
+}
+.a-black{
+    color:black;
+}
+.invisible{
+    opacity:0;
+}
+.a-red{
+    color:red;
+}
+.custom-car{
+    margin-bottom:0.5%;
+}
+.wrap-div{
+    word-wrap: break-word;
+}
+.items:hover{
+    opacity: 80%;
+    size: 150%;
+    transform: scale(1.0301);
+    transition: opacity 0.5s;
+    cursor: pointer;
+}
+.bi-person-circle-custom{
+    margin-top:-1%;
+    margin-right:1%;
+}
+#profile-container {
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 75%;
+    height: 0;
+    padding-bottom: 75%;
+    overflow: hidden;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+}
+.transparent{
+    background-color:grey;
+    height:600px;
+    padding-bottom:5;
+    width:400px;
+    color:grey;
+    font-size:0.001;
+    opacity:0;
+}
+.custom-upload{
+    width:75%;
+}
+.transparent:hover {
+    opacity:0.5;
+    transition: opacity 0.25s ease-in;
+}
+::-webkit-file-upload-button {
+    display: none;
+}
+.transparent-no-opac{
+    background-color:grey;
+    height:600px;
+    padding-bottom:5;
+    width:400px;
+    color:grey;
+    font-size:0.001;
+    opacity:0;
+}
+.car-custom{
+    margin-right:1%;
+    margin-bottom:0.75%;
+}
+.note{
+    height:200px;
+}
+.users-div{
+    margin-left: 12.5%;
+}
+.users-custom{
+    margin-top:-0.75%;
+    margin-right:0.5%;
+}
+.no-button{
+    background: none;
+    border: none;
+}
+.small-profile{
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 10%;
+    height: 0;
+    padding-bottom: 10%;
+    overflow: hidden;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+}
+.text-margin{
+    margin-top:1.25%;
+    margin-left:2%;
+    font-size:200%;
+}
+.ac-bg{
+    width: 100%;
+    height: 100%;
+    margin:0px;
+    align-items: center;
+}
+.why-text{
+    font-family: 'Anton', sans-serif;
+    font-size: 5rem;
+}
+.vert {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+}
+.center-div{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.back-btn{
+    margin-top:1.5%;
+}
+.bottom-border{
+    border-bottom: 1px solid #eeeba8;
+}
+.clearOptions {
+    display: inline;
+    padding: 0;
+    border: none;
+background: none;
+    text-decoration: underline;
+    color: #007bff; /* Blue color */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.clearOptions:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
+.cream {
+    color: #eeeba8;
+}
+.btn-cream {
+    background-color: #eeeba8;
+}
+.txt-green {
+    color:#597d35;
+}
+.box-bg {
+    background-color: #eeeba8;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.wrap-div{
+    word-wrap: break-word;
+}
+.items:hover{
+    opacity: 80%;
+    size: 150%;
+    transform: scale(1.0301);
+    transition: opacity 0.5s;
+    cursor: pointer;
+}
+.bi-person-circle-custom{
+    margin-top:-1%;
+    margin-right:1%;
+}
+#profile-container {
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 75%;
+    height: 0;
+    padding-bottom: 75%;
+    overflow: hidden;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+}
+.transparent{
+    background-color:grey;
+    height:600px;
+    padding-bottom:5;
+    width:400px;
+    color:grey;
+    font-size:0.001;
+    opacity:0;
+}
+.custom-upload{
+    width:75%;
+}
+.transparent:hover {
+    opacity:0.5;
+    transition: opacity 0.25s ease-in;
+}
+::-webkit-file-upload-button {
+    display: none;
+}
+.transparent-no-opac{
+    background-color:grey;
+    height:600px;
+    padding-bottom:5;
+    width:400px;
+    color:grey;
+    font-size:0.001;
+    opacity:0;
+}
+.car-custom{
+    margin-right:1%;
+    margin-bottom:0.75%;
+}
+.note{
+    height:200px;
+}
+.users-div{
+    margin-left: 12.5%;
+}
+.users-custom{
+    margin-top:-0.75%;
+    margin-right:0.5%;
+}
+.no-button{
+    background: none;
+    border: none;
+}
+.small-profile{
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 10%;
+    height: 0;
+    padding-bottom: 10%;
+    overflow: hidden;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+}
+.text-margin{
+    margin-top:1.25%;
+    margin-left:2%;
+    font-size:200%;
+}
+.ac-bg{
+    width: 100%;
+    height: 100%;
+    margin:0px;
+    align-items: center;
+}
+.why-text{
+    font-family: 'Anton', sans-serif;
+    font-size: 5rem;
+}
+.vert {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+}
+.center-div{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.back-btn{
+    margin-top:1.5%;
+}
+.bottom-border{
+    border-bottom: 1px solid #eeeba8;
+}
+.clearOptions {
+    display: inline;
+    padding: 0;
+    border: none;
+background: none;
+    text-decoration: underline;
+    color: #007bff; /* Blue color */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.clearOptions:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
+.cream {
+    color: #eeeba8;
+}
+.cream-bg {
+    background-color: #eeeba8;
+}
+.navbar-toggler {
+    width:20px;
+    height: 10px;
+    position: relative;
+    transition: .5s ease-in-out;
+}
+.navbar-toggler:focus {
+    outline: none;
+    box-shadow: none;
+    border:0;
+}
+.navbar-toggler:active {
+    outline: none;
+    box-shadow: none;
+    border:0;
+}
+.navbar-toggler-icon:focus {
+    outline: none;
+    box-shadow: none;
+    border:0;
+    
+}
+.navbar-toggler span {
+    margin: 0;
+    padding: 0;
+}
+.toggler-icon{
+    display:block;
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background: #eeeba8;
+    border-radius: 1px;
+    opacity: 1;
+    left: 0;
+    transform: rotate(0deg);
+    transition: .25s ease-in-out;
+}
+.middle-bar{
+    margin-top: 0px;
+}
+.navbar-toggler .top-bar{
+    margin-top: 0px;
+    transform: rotate(135deg);
+}
+.navbar-toggler .middle-bar {
+    opacity:0;
+    filter: alpha(opacity=0);
+}
+.navbar-toggler .bottom-bar {
+    margin-top: 0px;
+    transform: rotate(-135deg);
+}
+.navbar-toggler.collapsed .top-bar {
+    margin-top: -18px;
+    transform: rotate(0deg);
+}
+.navbar-toggler.collapsed .middle-bar {
+    opacity: 1;
+    filter: alpha(opacity=100);
+}
+.navbar-toggler.collapsed .bottom-bar {
+    margin-top: 18px;
+    transform: rotate(0deg);
+}
+/* extra {
+    --bs-bg-opacity: 0 !important;
+} */
+.box {
+    background-color: #eeeba8 !important;
+    border-color:#eeeba8 !important;
+}
+.notif {
+    margin-right: 5%;
+}
+.broken-pad {
+    padding-right: 2%;
+}
+.vert-div {
+    height: 100% !important;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+@font-face {
+    font-family: "akira-ex";
+    src: url(/static/AkiraExpandedDemo.ttf);
+    font-style: normal;
+    font-weight: normal;
+
+}
+.font {
+    font-family: "akira-ex";
+    color: #000;
+}
+.green {
+    background-color: #243c2f;
+}
+.cream-c {
+    color:#eeeba8;
+}
+h5 {
+    word-wrap: break-word;
+}
+.green-c{
+    color: #597d35
+}

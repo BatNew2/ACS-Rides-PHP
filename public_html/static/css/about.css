@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Quicksand:wght@500&display=swap');
+.centered {
+    margin-right: 10%;
+    margin-left: 10%;
+    color: #eeeba8;
+}
+@font-face {
+    font-family: "akira";
+    src: url(/static/AkiraExpandedDemo.ttf);
+    font-style: normal;
+    font-weight: normal;
+
+}
+h1 {
+    font-family: 'akira';
+    font-size: calc(1.5vw + 1.5vh);;
+}
+h4 {
+    font-size: calc(1.25vw + 1.25vh);;
+}
+.circle {
+    position: relative;
+    width: calc(5vw + 3vh);;
+    height: calc(5vw + 3vh);;
+    border-radius: 50%;
+    background-color: #eeeba8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-text {
+    font-size: 3.5vw;
+}
+.big-txt {
+    font-size: calc(1.25vw + 1.25vh);;
+    margin-bottom: 0;
+    font-family: 'Hammersmith One', sans-serif;
+}
+.small-txt {
+    font-family: 'Quicksand', sans-serif;
+    font-size: calc(.9vw + .9vh);;
+}
+.green-txt {
+    color: #597d35 !important;
+}
+.x {
+    margin-bottom: 1vh;
+    text-align: center;
+}
+.txt-center {
+    text-align: center;
+}
+.hammer {
+    font-family: 'Hammersmith One', sans-serif;
+}
+.mb-0 {
+    margin-bottom: 0;
+}
+hr {
+    color:#eeeba8;
+}
